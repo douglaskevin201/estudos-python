@@ -13,3 +13,9 @@ def test_cep_curto_invalido():
 
 def test_cep_com_letras_invalido():
     assert cep_valido("abcdefgh") == False
+
+def test_limpar_espaco_cep():
+    assert limpar_cep("0100 1000") == "01001000"
+
+def test_cep_vazio_invalido():
+    assert cep_valido("") == False
